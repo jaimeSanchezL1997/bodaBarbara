@@ -1,0 +1,18 @@
+[02-Aug-2025 18:57:43 America/Mexico_City] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::configure does not exist. in /home3/eventoes/public_html/Barbarayrodrigo/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:86
+Stack trace:
+#0 /home3/eventoes/public_html/Barbarayrodrigo/bootstrap/app.php(7): Illuminate\Foundation\Application::__callStatic('configure', Array, basePath: '/home3/eventoes...')
+#1 /home3/eventoes/public_html/Barbarayrodrigo/index.php(15): require_once('/home3/eventoes...')
+#2 {main}
+  thrown in /home3/eventoes/public_html/Barbarayrodrigo/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 86
+[02-Aug-2025 18:57:47 America/Mexico_City] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::configure does not exist. in /home3/eventoes/public_html/Barbarayrodrigo/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:86
+Stack trace:
+#0 /home3/eventoes/public_html/Barbarayrodrigo/bootstrap/app.php(7): Illuminate\Foundation\Application::__callStatic('configure', Array, basePath: '/home3/eventoes...')
+#1 /home3/eventoes/public_html/Barbarayrodrigo/index.php(15): require_once('/home3/eventoes...')
+#2 {main}
+  thrown in /home3/eventoes/public_html/Barbarayrodrigo/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 86
+[02-Aug-2025 18:57:48 America/Mexico_City] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::configure does not exist. in /home3/eventoes/public_html/Barbarayrodrigo/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:86
+Stack trace:
+#0 /home3/eventoes/public_html/Barbarayrodrigo/bootstrap/app.php(7): Illuminate\Foundation\Application::__callStatic('configure', Array, basePath: '/home3/eventoes...')
+#1 /home3/eventoes/public_html/Barbarayrodrigo/index.php(15): require_once('/home3/eventoes...')
+#2 {main}
+  thrown in /home3/eventoes/public_html/Barbarayrodrigo/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 86
